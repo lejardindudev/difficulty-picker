@@ -1,0 +1,23 @@
+@use "../../index" as *;
+.Display{
+    background-color: white;
+    text-align:center;
+    color:$textColor;
+    border-radius: 2em;
+    &.easy{
+        background-color: $easyColor;
+        color:white
+    }
+    &.moderate{
+        background-color: $moderateColor;
+        color:white
+    }
+    &.hard{
+        background-color: $hardColor;
+        color:white
+    }
+    &.insane{
+        background-color: $insaneColor;
+        color:white
+    }
+}

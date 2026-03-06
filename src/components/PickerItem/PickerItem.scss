@@ -1,0 +1,28 @@
+@use '../../index' as *;
+
+.Item{
+    list-style-type: none;
+    padding:.8em;
+    border-radius: 2em;
+    border:1px solid rgba(255, 255, 255, 0.502);
+    margin:.8em;
+    cursor:pointer;
+    &.active{
+        background-color: rgba(255, 255, 255, 0.502);
+    }
+    &:hover{
+        &.easy{
+            border-color:$easyColor;
+        }
+        &.moderate{
+            border-color:$moderateColor;
+        }
+        &.hard{
+            border-color:$hardColor;
+        }
+        &.insane{
+            border-color:$insaneColor;
+        }
+    }
+
+    }

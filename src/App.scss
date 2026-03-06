@@ -1,0 +1,26 @@
+.Picker{
+    &-header{
+        background-color: rgba(255, 255, 255, 0.372);
+        backdrop-filter: blur(15px);
+        border-radius: 2em;
+        padding:2em;
+        margin-bottom: 2em;
+    }
+    &-main{
+        display:grid;
+        @media screen AND (min-width:550px){
+            grid-template-columns: 1fr 1fr;
+            gap:1em;
+        }
+        &-display{
+            order:-1;
+             @media screen AND (min-width:550px){
+                order:0;
+             }
+        }
+        &-reset{
+            cursor:pointer;
+
+        }
+    }
+}

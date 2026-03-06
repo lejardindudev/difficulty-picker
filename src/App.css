@@ -1,0 +1,27 @@
+.Picker-header {
+  background-color: rgba(255, 255, 255, 0.372);
+  backdrop-filter: blur(15px);
+  border-radius: 2em;
+  padding: 2em;
+  margin-bottom: 2em;
+}
+.Picker-main {
+  display: grid;
+}
+@media screen and (min-width: 550px) {
+  .Picker-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 1em;
+  }
+}
+.Picker-main-display {
+  order: -1;
+}
+@media screen and (min-width: 550px) {
+  .Picker-main-display {
+    order: 0;
+  }
+}
+.Picker-main-reset {
+  cursor: pointer;
+}/*# sourceMappingURL=App.css.map */
